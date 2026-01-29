@@ -8,17 +8,17 @@ This is a weather app that allows you to check the current weather conditions (u
 
 Whether you’re planning a trip or just want to know if you need an umbrella, this app has you covered! ☔
 
-## The purpose of this project is to:
+## 🔹 The purpose of this project is to:
 
 ### 🌦️ Practice building a Weather Application using live API data  
 
-🔗 Learn how to fetch and handle data from external weather services  
+### 🔗 Learn how to fetch and handle data from external weather services  
 
-📍 Allow users to search weather conditions by city in real time  
+### 📍 Allow users to search weather conditions by city in real time  
 
-📊 Display useful information such as temperature, humidity, and forecasts  
+### 📊 Display useful information such as temperature, humidity, and forecasts  
 
-🎨 Improve UI design skills by creating a clean and user-friendly interface
+### 🎨 Improve UI design skills by creating a clean and user-friendly interface
 
 #### This application was created for educational purposes. It uses the OpenWeather API.
 
