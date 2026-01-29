@@ -1,5 +1,5 @@
 # 🌦️ Weather App
-This is a weather app that allows you to check the current weather conditions (using OpenWeatherMap API) for any city you choose. Built with a focus on simplicity and accuracy, it fetches real-time data and presents it in a clear and user-friendly interface.
+This is a weather app that allows you to check the current weather conditions (using OpenWeatherMap API) for any city you choose. Built with a focus on simplicity and accuracy, it fetches real-time data and presents it in a clear and user-friendly interface. 
 
 ## 🔹 Key Features:
 ### ☀ Live Weather Updates
@@ -7,6 +7,20 @@ This is a weather app that allows you to check the current weather conditions (u
 ### 🎨 Clean & Responsive UI
 
 Whether you’re planning a trip or just want to know if you need an umbrella, this app has you covered! ☔
+
+## The purpose of this project is to:
+
+### 🌦️ Practice building a Weather Application using live API data  
+
+🔗 Learn how to fetch and handle data from external weather services  
+
+📍 Allow users to search weather conditions by city in real time  
+
+📊 Display useful information such as temperature, humidity, and forecasts  
+
+🎨 Improve UI design skills by creating a clean and user-friendly interface
+
+#### This application was created for educational purposes. It uses the OpenWeather API.
 
 ✅ MAIN MENU:
 ![Image](https://github.com/user-attachments/assets/b610f315-26af-4995-a2af-caae6da15c33)
